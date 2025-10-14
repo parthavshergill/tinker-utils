@@ -1,0 +1,16 @@
+[ckpt]
+metric = "loss"
+criterion = "min"
+
+[resume]
+strategy = "latest"
+
+[loss]
+spike_threshold = 2.0
+plateau_eps = 0.001
+plateau_window = 50
+
+[compare]
+# Default metric and mode for run comparisons
+metric = "loss"
+mode = "min"

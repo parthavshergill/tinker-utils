@@ -1,0 +1,21 @@
+# tinker-utils Implementation Checklist
+
+- [x] T0: Project scaffold & tooling
+- [x] T1: JSONL I/O helpers + tests
+- [x] T2: Config loader + tests
+- [x] T3: Dynamic callable loader + tests
+- [x] T4: CLI scaffolding & error handling + tests
+- [x] T5: Checkpoints — Library API + tests
+- [x] T6: Checkpoints — CLI + tests
+- [x] T7: Resume — Library API + tests
+- [x] T8: Resume — CLI + tests
+- [x] T9: Loss health — Library API + tests
+- [x] T10: Loss health — CLI + tests
+- [x] T11–T12: Compare (lib + CLI) + tests
+- [x] T13–T14: Report (lib + CLI) + tests
+- [x] T15–T16: Batch stats (lib + CLI) + tests
+- [x] T17: Config integration into CLI + tests
+- [x] T18: State file management + tests
+- [x] T19: Watch command + tests
+- [x] T20: Validation command + tests
+- [x] T21–T25: Docs, help, versioning, release

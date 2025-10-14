@@ -1,0 +1,40 @@
+[project]
+name = "tinker-utils"
+version = "0.1.0"
+description = "Tinker Utilities CLI and library for training runs"
+readme = "docs/README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "tomli>=2.0.0; python_version<'3.11'",
+    "jsonlines>=3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.1.0",
+    "black>=23.0.0",
+    "pytest>=7.0.0",
+]
+
+[project.scripts]
+tku = "tku.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["tku", "tinker_utils"]
+
+[tool.black]
+line-length = 100
+target-version = ["py38", "py39", "py310", "py311", "py312"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py38"
+extend-exclude = ["tests", "examples", "tinker-api-reference.txt"]
+
+[tool.ruff.lint]
+select = ["E", "F"]
+ignore = []
